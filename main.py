@@ -38,6 +38,11 @@ def main():
             if obj.check_collision(player):
                 print("Game over!")
                 sys.exit()
+            for shot in shots:
+                if obj.check_collision(shot):
+                    obj.split()
+                    shot.kill()
+
 
         screen.fill("black")
 
